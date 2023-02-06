@@ -71,7 +71,46 @@ This is the contents of file2.txt
 
 ![image](https://user-images.githubusercontent.com/64169117/216869773-a7f89cdf-d6dc-4b22-a111-e0f35fd485de.png)
 
+# cd
+The `cd` (change directory) command is used to change the current working directory in a Linux terminal. The current working directory is the directory where you are currently located in the file system, and all relative file paths are resolved based on it.
 
+## Flags and Parameters
+### directory
 
+The directory or - (dash) symbol in conjunction with the cd command is a shorthand for the previous working directory. When you use cd -, it changes the current working directory back to the directory you were in before your last cd command.
 
+### <no input>
+
+`<no input>` in conjunction with the `cd` command changes the current working directory to the home directory of the current user.
+
+For example:
+
+$ cd
+$ pwd
+/home/user
+
+![image](https://user-images.githubusercontent.com/64169117/216871917-5bd4305c-402d-4252-aab4-7221e3630ea6.png)
+
+### ~
+
+The ~ (tilde) symbol is a shorthand for the home directory of the current user. When used with the cd command, it changes the current working directory to the home directory. For example:
+
+$ cd ~
+
+![image](https://user-images.githubusercontent.com/64169117/216870818-c780b858-113b-408b-936a-fd643552e524.png)
+
+### ..
+
+The `..` (double dot) in conjunction with the `cd` command changes the current working directory to the parent directory.
+
+For example, if you are in the directory `/home/user/docs`, you can use the `cd ..` command to change to the parent directory `/home/user`:
+
+$ cd /home/user/docs
+$ pwd
+/home/user/docs
+$ cd ..
+$ pwd
+/home/user
+
+![image](https://user-images.githubusercontent.com/64169117/216872253-e01c7595-c73d-434e-b017-0a2efdb41f95.png)
 
