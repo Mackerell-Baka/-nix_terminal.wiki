@@ -115,20 +115,52 @@ $ pwd
 ![image](https://user-images.githubusercontent.com/64169117/216872253-e01c7595-c73d-434e-b017-0a2efdb41f95.png)
 
 # chmod
-## Flags and Parameters
+
+A Unix command that stands for "change mode." It is used to change the permissions on a file or directory, determining who can read, write, and execute the files. 
+
+chmod 644 example.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217020661-81b6e352-dd8c-421c-97c9-d4513b3fc2ed.png)
 
 # cp
-## Flags and Parameters
+A Unix command that stands for "copy." It is used to copy files or directories from one location to another.
 
 # grep
+A Unix command that stands for "global regular expression print." It is used to search for a specified pattern in a file or multiple files. The pattern can be specified as a regular expression, which allows for sophisticated pattern matching.
+
 ## Flags and Parameters
+
 ### keyword file
+The "keyword" argument is the pattern that "grep" should search for, and the "file" argument specifies the file or files that "grep" should search in.
+
+grep example sample.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217022349-fb1b3285-4a84-441a-997c-a6d6e019ad8c.png)
+
 ### -l
 
+The -l (lowercase "L") flag is an option for the "grep" command. When used, it changes the output format so that only the names of files that contain the specified pattern are displayed, instead of the actual matching lines.
+
+grep -l example sample.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217022850-b91fe95e-65d0-4cf7-90c6-5788f0dfadb6.png)
+
 # head
+A Unix command that is used to display the first few lines of a file. By default, "head" displays the first 10 lines of the specified file.
+
+head sample.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217023420-543ec70e-e864-4662-9277-cd7bea21031f.png)
+
 ## Flags and Parameters
-### file
+
 ### -n
+
+Used to specify a different number of lines to display followed by the number of lines you want to display.
+
+head -n 5 sample.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217024743-de4eb848-7ea2-4651-bbf6-25351c5ce6ad.png)
 
 # help 
 ## Flags and Parameters
