@@ -114,3 +114,73 @@ $ pwd
 
 ![image](https://user-images.githubusercontent.com/64169117/216872253-e01c7595-c73d-434e-b017-0a2efdb41f95.png)
 
+# chmod
+## Flags and Parameters
+
+# cp
+## Flags and Parameters
+
+# grep
+## Flags and Parameters
+### keyword file
+### -l
+
+# head
+## Flags and Parameters
+### file
+### -n
+
+# help 
+## Flags and Parameters
+### command
+
+# history
+
+# less
+## Flags and Parameters
+### file
+
+# ls
+## Flags and Parameters
+### -a
+### -l
+### -h
+
+# mkdir
+## Flags and Parameters
+### file 1 file 2
+
+# pwd
+
+# rm
+## Flags and Parameters
+### file
+### -r
+### fil*e
+### *file
+### file*
+
+# split
+## Flags and Parameters
+### file
+### -b
+### -l
+
+# sort
+## Flags and Parameters
+### file
+
+# tail
+## Flags and Parameters
+### file
+### -n 
+# touch 
+## Flags and Parameters
+### file
+### -m
+### -a
+
+# !
+
+# who
+
