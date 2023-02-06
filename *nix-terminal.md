@@ -262,10 +262,29 @@ rm file*
 ![image](https://user-images.githubusercontent.com/64169117/217033154-81ec944c-ee34-4310-b013-4c49066273f9.png)
 
 # split
+
+Used to split a large file into smaller files. The original file is divided into multiple smaller files based on the specified size or number of lines. The split files are given unique names, typically with a suffix indicating the part number.
+
 ## Flags and Parameters
+
 ### file
+
+Specifies the name of the file to be split
+
 ### -b
+Specifies the size of each split file in bytes. It is used to divide the input file into multiple smaller files of a specified size. 
+
+split -b 1000000 -n 10 large_file.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217043183-9644407d-c7ca-4c2f-ac48-f69deab1c64e.png)
+
 ### -l
+
+Specifies the number of lines in each split file. It is used to divide the input file into multiple smaller files based on the number of lines. 
+
+split -l 10 large_file.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217043564-04c494de-5dde-4d86-a9df-d4c4dd9a0626.png)
 
 # sort
 ## Flags and Parameters
