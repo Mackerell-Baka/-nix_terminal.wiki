@@ -287,21 +287,58 @@ split -l 10 large_file.txt
 ![image](https://user-images.githubusercontent.com/64169117/217043564-04c494de-5dde-4d86-a9df-d4c4dd9a0626.png)
 
 # sort
-## Flags and Parameters
-### file
+
+Used to sort and merge text files. It sorts lines of text in a specified file or standard input and writes the result to standard output. 
+
+sort file1.txt file2.txt > sorted_file.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217326426-1956360a-1490-4d39-a457-dc0e5c1cf0a4.png)
 
 # tail
+
+Used to display the last few lines of a text file or standard input. 
+
 ## Flags and Parameters
-### file
+
 ### -n 
 
-# touch 
+Specific and display the number of lines of code. 
+
+tail -n 20 file.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217326964-3c32b456-20c0-462f-a04a-256855d7943e.png)
+
+# touch
+ 
+Used to create new empty files or to update the timestamps of existing files. 
+
 ## Flags and Parameters
-### file
+
 ### -m
+
+Used to set the modification time of a file. When this flag is used, the modification time of the specified file is set to the specified time, and the access time is not changed. 
+
+touch -m file.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217328241-aed146e6-fe28-4df0-a1a1-4900d07cf720.png)
+
+touch -m "2022-12-31 23:59:59" file.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217328292-66021502-16c1-4555-96f8-937c12bd5985.png)
+
 ### -a
 
-# !
+Used to change only the access time of the file and not the modification time. When this flag is used, the access time of the specified file is set to the current time, and the modification time is not changed. 
+
+touch -a file.txt
+
+![image](https://user-images.githubusercontent.com/64169117/217328781-75f2acb7-68f0-4198-b176-d4d9e619d0c5.png)
+
+# ! (Bang)
+
+The ! symbol is used in the shell to perform history expansion, which allows you to use commands from your command history. When you type `!` followed by a string or number, the shell searches your command history for the most recent command that begins with that specified string or has the specified number. 
 
 # who
+
+Used to display information about users who are currently logged in to the system. The information displayed includes the user's username, the terminal name or device associated with the user, the date and time the user logged in, and the hostname or IP address of the machine the user is logged in from. 
 
